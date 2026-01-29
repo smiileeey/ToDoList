@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="reminder_options">
+        <item>Tidak ada</item>
+        <item>Saat deadline</item>
+        <item>10 menit sebelum</item>
+        <item>1 jam sebelum</item>
+        <item>1 hari sebelum</item>
+    </string-array>
+</resources>
